@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive JavaScript Multiple Choice Quiz App.">
+    <title>Quiz App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/quiz-app.css">
+</head>
+<body>
+    <main class="quiz-container">
+        <section id="quiz-question-section">
+            <h1>Welcome to the Quiz App</h1>
+            <p id="question-counter"></p>
+            <h2 id="quiz-question"></h2>
+            <div id="options-list">
+                <!-- Options will be dynamically generated here -->
+            </div>
+            <p id="feedback" aria-live="polite"></p>
+            <button id="next-btn">Next</button>
+        </section>
+        <section id="result-container">
+            <h1>Quiz Completed!</h1>
+            <h2 id="final-score"></h2>
+            <p id="result-feedback"></p>
+            <button id="restart-btn">Restart Quiz</button   >
+        </section>
+    </main>
+
+    <!-- Quiz App Script -->
+    <script src="js/quiz-app.js"></script>
+</body>
+</html>

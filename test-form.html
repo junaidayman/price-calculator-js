@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="userForm">
+
+        <label for="username">Name:</label>
+        <input type="text" name="username" id="username"/>
+
+        <label for="email">Email:</label>
+        <input type="text" name="email" id="email"/>
+
+        <button type="submit">submit</button>
+        <button type="reset">reset</button>
+    </form>
+
+<!-- e.preventDefault() - function inbuilt  -->
+    <script>
+        // userForm.addEventListener('submit',()=>{
+        //     alert('form submitted successfully')
+        // })
+
+        userForm.addEventListener('submit',func1);
+        function func1(e){
+            e.preventDefault();
+            console.log('hello!  form got submitted!!');
+        }
+
+
+    </script>
+
+</body>
+</html>
