@@ -294,6 +294,20 @@ button:focus-visible {
     }
 }
 
+#score-display {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 18px;
+    margin-bottom: 20px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #eef2ff, #ede9fe);
+    color: #4f46e5;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid #c7d2fe;
+    transition: all 0.3s ease;
+}
 
 @media (max-width: 600px) {
 

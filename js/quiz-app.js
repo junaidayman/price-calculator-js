@@ -58,6 +58,12 @@ const scoreElement = document.getElementById("final-score");
 const resultFeedbackElement = document.getElementById("result-feedback");
 const restartButton = document.getElementById("restart-btn");
 
+// Display Live Score
+const scoreDisplayElement = document.createElement("p");
+scoreDisplayElement.id = "live-score";
+scoreDisplayElement.textContent = `Score: ${score} / ${questions.length}`;
+quizContainer.prepend(scoreDisplayElement);
+
 // Render the current question and options
 function displayQuestion() {
     const currentQuestion = questions[currentQuestionIndex];
@@ -98,6 +104,7 @@ function handleOptionClick(selectedOption, selectedButton) {
         selectedButton.classList.add("correct");
         feedbackElement.textContent = "Correct! Well done.";
         score++;
+        scoreDisplayElement.textContent = `Score: ${score} / ${questions.length}`;
     } else {
         selectedButton.classList.add("wrong");
         feedbackElement.textContent = "Incorrect! The correct answer is: " + currentQuestion.correctAnswer;
@@ -151,6 +158,9 @@ function restartQuiz() {
     score = 0;
     resultsContainer.style.display = "none";
     quizContainer.style.display = "block";
+
+    // Reset the live score
+    scoreDisplayElement.textContent = `Score: ${score} / ${questions.length}`;
 
     displayQuestion();
 }
